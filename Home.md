@@ -4,6 +4,11 @@ It is a quick example showing its main features. I will update it as I improve F
 
 For the impatient :-P, you have [screen captures](https://github.com/rbejar/Focalize.js/wiki/Screen-Captures).
 
+# Browser compatibility
+* Desktop: I work in Linux, and for now I test mainly there. It works better in Firefox, and acceptably in Chromium and Opera. It should work also in Chrome, and in any of these browsers in other operating systems. 
+
+* Mobile: It is not the primary target, but it seems that the presentations can be seen in Firefox and Chrome for Android (again, better in Firefox). As of 2013-10-10 I have added basic gesture support, but it is pretty limited for now (see the Change log).
+
 # Change log
 * **2013-10-10:** Added basic support for gestures. Currently it only works on Firefox in Android. Swipe left/right to go to next/previous slide. Pinch in to go to thumbnails. Tap on a thumbnail to go to that slide. As the thumbnails are generated dynamically, it takes a while for a mobile device to show them.
 
