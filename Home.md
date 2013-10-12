@@ -10,6 +10,8 @@ For the impatient :-P, you have [screen captures](https://github.com/rbejar/Foca
 * Mobile: It is not the primary target, but it seems that the presentations can be seen in Firefox and Chrome for Android (again, better in Firefox). As of 2013-10-10 I have added basic gesture support, but it is pretty limited for now (see the Change log).
 
 # Change log
+* **2013-10-12:** Improved performance with thumbnails. Now they are created at the beginning and reused afterwards. The improvement is clearly noticeable on mobile (only on Firefox-Android for now), but it is the "proper" solution on desktops too.
+
 * **2013-10-10:** Added basic support for gestures. Currently it only works on Firefox in Android. Swipe left/right to go to next/previous slide. Pinch in to go to thumbnails. Tap on a thumbnail to go to that slide. As the thumbnails are generated dynamically, it takes a while for a mobile device to show them.
 
 * **Previously:** Now you can see thumbnails of all your slides (`T`). The current one is highlighted. You can click on any slide and the presentation scrolls to there. Press the `T` to go back to presentation mode (to the same slide where you were).
